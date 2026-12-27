@@ -1,0 +1,19 @@
+timestamp,asset_code,sensor_type,value,unit,quality_code,is_outlier
+2026-12-27 08:00:00+00:00,BUS-001,engine_temperature,72.1,celsius,valid,False
+2026-12-27 08:05:00+00:00,BUS-001,engine_temperature,73.4,celsius,valid,False
+2026-12-27 08:10:00+00:00,BUS-001,engine_temperature,74.0,celsius,valid,False
+2026-12-27 08:15:00+00:00,BUS-001,engine_temperature,75.2,celsius,valid,False
+2026-12-27 08:20:00+00:00,BUS-001,engine_temperature,76.0,celsius,valid,False
+2026-12-27 08:25:00+00:00,BUS-001,engine_temperature,77.5,celsius,valid,False
+2026-12-27 08:00:00+00:00,BUS-001,vibration,2.1,mm_s,valid,False
+2026-12-27 08:05:00+00:00,BUS-001,vibration,2.4,mm_s,valid,False
+2026-12-27 08:10:00+00:00,BUS-001,vibration,2.2,mm_s,valid,False
+2026-12-27 08:15:00+00:00,BUS-001,vibration,2.8,mm_s,valid,False
+2026-12-27 08:20:00+00:00,BUS-001,vibration,3.1,mm_s,valid,False
+2026-12-27 08:25:00+00:00,BUS-001,vibration,12.5,mm_s,valid,True
+2026-12-27 08:00:00+00:00,BUS-002,engine_temperature,68.3,celsius,valid,False
+2026-12-27 08:05:00+00:00,BUS-002,engine_temperature,69.0,celsius,valid,False
+2026-12-27 08:10:00+00:00,BUS-002,engine_temperature,69.4,celsius,valid,False
+2026-12-27 08:15:00+00:00,BUS-002,engine_temperature,70.2,celsius,valid,False
+2026-12-27 08:20:00+00:00,BUS-002,engine_temperature,70.8,celsius,valid,False
+2026-12-27 08:25:00+00:00,BUS-002,engine_temperature,71.3,celsius,valid,False
