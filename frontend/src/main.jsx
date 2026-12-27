@@ -26,6 +26,9 @@ function App() {
 
   async function refresh() {
     try {
+      if (window.location.hostname.endsWith('github.io')) {
+        throw new Error('Public static demo mode');
+      }
       const [nextSummary, nextNotifications, nextOrders] = await Promise.all([
         get('/dashboard/summary'),
         get('/notifications'),
